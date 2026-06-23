@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Form</title>
+</head>
+<body>
+
+<h2>Tell Us About Yourself</h2>
+
+<p>Name:</p>
+<input type="text" id="name">
+
+<p>Age:</p>
+<input type="number" id="age">
+
+<p>State:</p>
+<input type="text" id="state">
+
+<p>Local Government:</p>
+<input type="text" id="lga">
+
+<p>Gender:</p>
+<input type="text" id="gender">
+
+<p>Vision:</p>
+<input type="text" id="vision">
+
+<br><br>
+
+<button onclick="showResult()">Submit</button>
+
+<p id="result"></p>
+
+<script>
+function showResult() {
+  let name = document.getElementById("name").value;
+  let age = document.getElementById("age").value;
+  let state = document.getElementById("state").value;
+  let lga = document.getElementById("lga").value;
+  let gender = document.getElementById("gender").value;
+  let vision = document.getElementById("vision").value;
+
+  document.getElementById("result").innerHTML =
+  "My name is " + name + ", " + age +
+  " years old. I am from " + lga + ", " + state +
+  ". Furthermore, I am a " + gender +
+  ". My vision is to " + vision + ".";
+}
+</script>
+
+</body>
+</html>
